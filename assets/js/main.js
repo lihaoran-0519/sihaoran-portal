@@ -10,7 +10,6 @@ const I18N = {
     aboutParagraphs: [
       "你好，这里是我的个人平台门户。我会围绕自己的兴趣和业务能力，做一些网站与系统。",
       "包括但不限于：大模型知识库、门禁出入平台、光伏系统、日常小工具等等。",
-      "当然可能最后什么都没做成。不管怎样，先努力去做吧。",
     ],
     icp: "ICP 备案号待补充",
     enter: "进入",
@@ -31,6 +30,18 @@ const I18N = {
         title: "光伏系统",
         desc: "光伏运维与管理，接入后开放。",
       },
+      finance: {
+        title: "财务小工具",
+        desc: "记账、预算与财务辅助，即将开放。",
+      },
+      devtools: {
+        title: "开发小工具",
+        desc: "开发常用工具合集，即将开放。",
+      },
+      games: {
+        title: "游戏小工具",
+        desc: "轻松小游戏与娱乐工具，即将开放。",
+      },
     },
   },
   en: {
@@ -43,7 +54,6 @@ const I18N = {
     aboutParagraphs: [
       "Hi — this is my personal platform portal. I'll build sites and systems around my interests and skills.",
       "Including but not limited to: LLM knowledge bases, access control platforms, solar systems, everyday tools, and more.",
-      "Maybe none of it ships in the end. Either way, I'll start by doing the work.",
     ],
     icp: "ICP filing number pending",
     enter: "Enter",
@@ -64,6 +74,18 @@ const I18N = {
         title: "Solar System",
         desc: "Solar ops and admin — opening after integration.",
       },
+      finance: {
+        title: "Finance Tools",
+        desc: "Bookkeeping and budget helpers — coming soon.",
+      },
+      devtools: {
+        title: "Dev Tools",
+        desc: "Everyday developer utilities — coming soon.",
+      },
+      games: {
+        title: "Game Tools",
+        desc: "Light games and fun utilities — coming soon.",
+      },
     },
   },
 };
@@ -72,6 +94,9 @@ const APP_DEFS = [
   { id: "ai", href: "/ai" },
   { id: "access", href: "" },
   { id: "solar", href: "" },
+  { id: "finance", href: "" },
+  { id: "devtools", href: "" },
+  { id: "games", href: "" },
 ];
 
 function detectLang() {
